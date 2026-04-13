@@ -1,0 +1,270 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjeev & Ashritha Wedding</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Poppins;background:#4b0000;color:#f5e6c8;overflow-x:hidden}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px}
+
+.hero{background:radial-gradient(circle,#7a0c0c,#3a0000);flex-direction:column;position:relative}
+
+h1{font-family:"Playfair Display";font-size:4rem;color:#f7d9a0;letter-spacing:2px}
+h2{font-family:"Playfair Display";font-size:2.5rem;margin-bottom:20px}
+p{max-width:650px;margin:10px auto;line-height:1.6}
+
+.btn{margin-top:30px;padding:14px 30px;border:1px solid #f7d9a0;color:#f7d9a0;background:transparent;cursor:pointer;transition:.4s}
+.btn:hover{background:#f7d9a0;color:#4b0000;transform:scale(1.05)}
+
+.hidden{display:none}
+
+.light{background:#f4efe7;color:#3a1a1a}
+
+.fade{opacity:0;transform:translateY(40px);transition:1s}
+.fade.show{opacity:1;transform:translateY(0)}
+
+.timeline{max-width:500px;margin:auto;text-align:left}
+.timeline div{margin:15px 0;padding-left:10px;border-left:2px solid #caa45f}
+
+.gold-particles span{position:absolute;width:4px;height:4px;background:#f7d9a0;border-radius:50%;animation:float 8s infinite}
+@keyframes float{0%{transform:translateY(0)}100%{transform:translateY(-100vh)}}
+
+iframe{width:100%;max-width:500px;height:300px;border:none;margin-top:20px}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:20px}
+.gallery img{width:100%;border-radius:15px;transition:.4s}
+.gallery img:hover{transform:scale(1.08);box-shadow:0 10px 30px rgba(0,0,0,0.4)}
+
+.sparkle{position:fixed;width:6px;height:6px;background:#f7d9a0;border-radius:50%;pointer-events:none;animation:fadeOut 1s forwards}
+@keyframes fadeOut{to{opacity:0;transform:scale(2)}}
+
+@media(max-width:768px){h1{font-size:2.3rem}h2{font-size:1.7rem}}
+</style>
+</head>
+
+<body>
+
+ CINEMATIC INTRO OVERLAY
+<div id="overlay" style="position:fixed;inset:0;background:#2a0000;display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity 1.2s ease;">
+  <div style="text-align:center;color:#f7d9a0">
+    <h1 style="font-size:2.2rem;letter-spacing:3px">Sanjeev & Ashritha</h1>
+    <p style="margin-top:10px">A Wedding Invitation</p>
+    <button class="btn" style="margin-top:25px" onclick="enterSite()">Enter</button>
+  </div>
+</div>
+
+<section class="hero" id="start">
+<div class="gold-particles">
+<span style="left:10%;animation-delay:1s"></span>
+<span style="left:30%;animation-delay:2s"></span>
+<span style="left:50%;animation-delay:3s"></span>
+<span style="left:70%;animation-delay:4s"></span>
+</div>
+
+<p>YOU ARE CORDIALLY INVITED</p>
+<h1>Sanjeev<br>&<br>Ashritha</h1>
+<p>APRIL 1, 2026 · KAKINADA</p>
+<button class="btn" onclick="openInvite()">OPEN INVITATION ↓</button>
+</section>
+
+<section class="hero hidden" id="intro">
+<p>TOGETHER WITH THEIR FAMILIES</p>
+<h1>Sanjeev & Ashritha</h1>
+<p>request the honour of your presence</p>
+<button class="btn" onclick="scrollNext()">SCROLL ↓</button>
+</section>
+
+<section class="light fade">
+<div>
+<h2>A love written in the stars</h2>
+<p>What began as a chance encounter grew into a love beyond imagination. Years of laughter and memories brought them here today.</p>
+</div>
+</section>
+
+<section class="fade">
+<div>
+<h1>01</h1>
+<p>APRIL · 2026</p>
+<p>Wednesday</p>
+<p><b>Muhurtham at 9:45 PM</b></p>
+</div>
+</section>
+
+<section class="light fade">
+<div>
+<h2>Celebration Schedule</h2>
+<div class="timeline">
+<div><b>6:00 PM</b> - Guest Arrival</div>
+<div><b>7:00 PM</b> - Dinner</div>
+<div><b>7:30 PM</b> - Rituals</div>
+<div><b>9:45 PM</b> - Marriage Muhurtham</div>
+</div>
+</div>
+</section>
+
+<section class="fade">
+<div>
+<h2>Where we say I Do</h2>
+<p>Sri Pilli Anantha Lakshmi Satyanarayana Convention</p>
+<p>Near Musalamma Temple, Kakinada</p>
+<button class="btn" onclick="openMap()">VIEW ON MAP</button>
+<iframe src="https://maps.google.com/maps?q=Kakinada&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+</section>
+
+<!-- GALLERY 
+<section class="light fade">
+<div>
+<h2>Our Moments</h2>
+<div class="gallery">
+<img src="https://picsum.photos/300/400?1">
+<img src="https://picsum.photos/300/400?2">
+<img src="https://picsum.photos/300/400?3">
+<img src="https://picsum.photos/300/400?4">
+</div>
+</div>
+</section>
+
+<section class="hero fade">
+<h2>"Your blessings are more precious to us than any gift in this world."</h2>
+<p>— Sanjeev & Ashritha</p>
+</section>
+
+<script>
+function enterSite(){
+ const o=document.getElementById('overlay');
+ o.style.opacity='0';
+ setTimeout(()=>o.style.display='none',1200);
+}
+
+function openInvite(){
+ document.getElementById('start').classList.add('hidden');
+ document.getElementById('intro').classList.remove('hidden');
+}
+
+function scrollNext(){
+ window.scrollTo({top:window.innerHeight,behavior:'smooth'});
+}
+
+function openMap(){
+ window.open("https://maps.app.goo.gl/bcqqHve7aTMHFWTK6","_blank");
+}
+
+// Sparkle Cursor
+document.addEventListener('mousemove',e=>{
+ const s=document.createElement('div');
+ s.className='sparkle';
+ s.style.left=e.pageX+'px';
+ s.style.top=e.pageY+'px';
+ document.body.appendChild(s);
+ setTimeout(()=>s.remove(),800);
+});
+
+// Fade Animation
+const faders=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+ faders.forEach(el=>{
+  const rect=el.getBoundingClientRect();
+  if(rect.top<window.innerHeight-100){
+   el.classList.add('show');
+  }
+ });
+});
+</script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harika & Venkat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Overlay -->
+<div id="overlay">
+  <div class="overlay-content">
+    <h1>Harika & Venkat</h1>
+    <p>Wedding Invitation</p>
+    <button onclick="enterSite()">Enter</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="start">
+  <p class="small">YOU ARE CORDIALLY INVITED</p>
+  <h1>Harika <span>&</span> Venkat</h1>
+  <p>MAY 3, 2026 · VIJAYAWADA</p>
+  <button onclick="openInvite()">OPEN INVITATION ↓</button>
+</section>
+
+<!-- INTRO -->
+<section class="hero hidden" id="intro">
+  <p class="small">TOGETHER WITH THEIR FAMILIES</p>
+  <h1>Harika & Venkat</h1>
+  <p>request the honour of your presence</p>
+  <div class="scroll-btn" onclick="scrollNext()">SCROLL</div>
+</section>
+
+<!-- STORY -->
+<section class="light fade">
+  <h2>A love written <span>in the stars</span></h2>
+  <p>
+    What began as a chance encounter grew into a love beyond imagination.
+    Years of laughter and memories brought them here today.
+  </p>
+</section>
+
+<!-- DATE -->
+<section class="fade center">
+  <h1 class="big">03</h1>
+  <p>MAY · 2026</p>
+  <p>Sunday</p>
+  <p class="highlight">Reception at 11:30 AM</p>
+</section>
+
+<!-- SCHEDULE -->
+<section class="light fade">
+  <h2>Celebration <span>Schedule</span></h2>
+
+  <div class="timeline">
+    <div class="step">11:00 AM <span>Guest Arrival</span></div>
+    <div class="step">11:30 AM <span>Reception Rituals </span></div>
+    <div class="step">12:30 PM <span>Lunch & Feast</span></div>
+    <div class="step">1:30 PM <span>Chitchat with Family Members✨</span></div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="fade center">
+  <h2>Where we <span>say I Do</span></h2>
+
+  <div class="location-card">
+    <h3>Royal Banquet Hall</h3>
+    <p>Opp SBI Bank, Pipula Road, Singh Nagar, Vijayawada</p>
+    <button onclick="openMap()">VIEW ON MAP</button>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="hero fade">
+  <h2 class="quote">
+    "Your blessings are more precious to us than any gift in this world."
+  </h2>
+  <p>— Harika & Venkat</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
